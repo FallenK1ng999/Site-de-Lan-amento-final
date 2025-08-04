@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Sansation", sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #008EB0, #10D8FC);
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 700px;
+  text-align: center;
+}
+
+.icone {
+  font-size: 40px;
+  margin-bottom: 15px;
+
+}
+
+.amarelo {
+  color: #ffd60a;
+}
+
+.contador {
+  display: flex;
+  justify-content: space-around;
+  margin: 2rem 0;
+  gap: 10px;
+}
+
+.contador div {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  border-radius: 10px;
+  width: 20rem;
+
+}
+
+.contador span {
+  font-size: 2rem;
+  font-weight: bold;
+  display: block;
+}
+
+.email-box form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 1rem 0;
+}
+
+.email-box input {
+  padding: 0.7rem;
+  width: 60%;
+  border-style: none;
+  border-radius: 10px;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(19.5px);
+  -webkit-backdrop-filter: blur(19.5px);
+}
+
+.email-box button {
+  padding: 0.7rem 1.2rem;
+  background-color: #ffd60a;
+  color: #333;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(19.5px);
+  -webkit-backdrop-filter: blur(19.5px);
+  border: 1px solid rgba(255, 255, 255, 0.33);
+
+}
+
+input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.recursos {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.recursos div {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 1rem;
+  width: 30%;
+  min-width: 150px;
+}
+
+.icone-circular {
+  background-color: #ffd60a;
+  color: #333;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  margin-bottom: 0.5rem;
+}
+
+.social {
+ margin-top: 2rem;
+}
+
+.social a {
+  margin: 0 0.5rem;
+}
